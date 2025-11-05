@@ -2,6 +2,10 @@
 
 MCP Server for the Grok API, enabling chat, completions, embeddings and model operations with Grok AI. It is implemented using [FastMCP](https://github.com/punkpeye/fastmcp) for quick setup and tool registration. By default the server exposes an HTTP streaming endpoint on port `8080`.
 
+<a href="https://glama.ai/mcp/servers/@BrewMyTech/grok-mcp">
+  <img width="380" height="200" src="https://glama.ai/mcp/servers/@BrewMyTech/grok-mcp/badge" alt="Grok Server MCP server" />
+</a>
+
 ### Features
 
 - **Multiple Operation Types**: Support for chat completions, text completions, embeddings, and model management
